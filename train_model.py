@@ -10,7 +10,7 @@ import os
 # ----------------------------
 # 1. Load the dataset
 # ----------------------------
-data_path = r"C:\Users\JAYA KRISHNA\Downloads\Employee_Salary_Prediction-main\adult_3_cleaned.csv"
+data_path = r"C:\Users\sindh\Downloads\Employee_Salary_Prediction-main\adult_3_cleaned.csv"
 
 if not os.path.exists(data_path):
     raise FileNotFoundError(f"❌ Dataset not found at: {data_path}")
@@ -79,3 +79,4 @@ with open(model_path, 'wb') as f:
     }, f)
 
 print(f"🎉 Model and encoders saved successfully at: {model_path}")
+
